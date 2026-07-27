@@ -1,0 +1,13 @@
+User-agent: *
+Allow: /
+Allow: /services
+Allow: /about
+Allow: /gallery
+Allow: /blog
+Allow: /locations
+Allow: /contact
+Disallow: /admin
+Disallow: /.next
+Disallow: /api
+
+Sitemap: https://dermstrata.com/sitemap.xml

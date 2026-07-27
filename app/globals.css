@@ -1,0 +1,173 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-inter), -apple-system, BlinkMacSystemFont, 'Segoe UI',
+    'Roboto', sans-serif;
+  color: #1f2937;
+  background-color: #fdfdfb;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* ---------- Typography ---------- */
+.font-display {
+  font-family: var(--font-playfair), Georgia, serif;
+}
+
+/* ---------- Gradients ---------- */
+.gradient-primary {
+  background: linear-gradient(135deg, #16a34a 0%, #22c55e 45%, #15803d 100%);
+}
+
+.gradient-hero {
+  background: linear-gradient(135deg, #0f5132 0%, #15803d 40%, #16a34a 75%, #1c8f52 100%);
+}
+
+.gradient-mesh {
+  background-color: #16a34a;
+  background-image:
+    radial-gradient(at 15% 20%, rgba(74, 222, 128, 0.55) 0px, transparent 55%),
+    radial-gradient(at 85% 10%, rgba(213, 147, 51, 0.35) 0px, transparent 50%),
+    radial-gradient(at 75% 85%, rgba(21, 128, 61, 0.6) 0px, transparent 55%),
+    radial-gradient(at 25% 90%, rgba(34, 197, 94, 0.45) 0px, transparent 50%);
+}
+
+.text-gradient {
+  background: linear-gradient(120deg, #16a34a 0%, #22c55e 40%, #d59333 100%);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: gradient-x 6s ease infinite;
+}
+
+.text-gradient-gold {
+  background: linear-gradient(120deg, #e0ad57 0%, #f3e0b8 50%, #d59333 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* ---------- Glass ---------- */
+.glass-effect {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(16px) saturate(160%);
+  -webkit-backdrop-filter: blur(16px) saturate(160%);
+}
+
+.glass-dark {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+/* ---------- Buttons ---------- */
+.btn-primary {
+  @apply relative inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full font-semibold text-white overflow-hidden transition-all duration-300;
+  background: linear-gradient(135deg, #16a34a 0%, #22c55e 100%);
+  box-shadow: 0 8px 24px -8px rgba(22, 163, 74, 0.6);
+}
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 32px -8px rgba(22, 163, 74, 0.7);
+}
+.btn-primary::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(120deg, transparent 30%, rgba(255, 255, 255, 0.35), transparent 70%);
+  background-size: 250% 100%;
+  background-position: -100% 0;
+  transition: background-position 0.7s ease;
+}
+.btn-primary:hover::after {
+  background-position: 200% 0;
+}
+
+.btn-secondary {
+  @apply inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full font-semibold text-primary-700 border-2 border-primary-600 bg-white/60 transition-all duration-300 hover:bg-primary-600 hover:text-white hover:-translate-y-0.5;
+}
+
+.btn-gold {
+  @apply inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full font-semibold text-white transition-all duration-300 hover:-translate-y-0.5;
+  background: linear-gradient(135deg, #d59333 0%, #e0ad57 100%);
+  box-shadow: 0 8px 24px -8px rgba(213, 147, 51, 0.6);
+}
+
+/* ---------- Cards ---------- */
+.card-hover {
+  @apply transition-all duration-500;
+}
+.card-hover:hover {
+  transform: translateY(-8px);
+}
+
+/* ---------- Reveal on scroll ---------- */
+.reveal {
+  opacity: 0;
+  transform: translateY(32px);
+  transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1),
+    transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: opacity, transform;
+}
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ---------- Decorative ---------- */
+.shimmer-bg {
+  background: linear-gradient(90deg, #f2f0e7 25%, #faf1dd 50%, #f2f0e7 75%);
+  background-size: 200% 100%;
+  animation: shimmer 2.5s linear infinite;
+}
+
+/* Section divider — soft wave */
+.divider-fade {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(22, 163, 74, 0.35), transparent);
+}
+
+/* ---------- Scrollbar ---------- */
+::-webkit-scrollbar {
+  width: 11px;
+}
+::-webkit-scrollbar-track {
+  background: #f2f0e7;
+}
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(#22c55e, #16a34a);
+  border-radius: 999px;
+  border: 2px solid #f2f0e7;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(#16a34a, #15803d);
+}
+
+/* Respect reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+  .reveal {
+    opacity: 1;
+    transform: none;
+  }
+}

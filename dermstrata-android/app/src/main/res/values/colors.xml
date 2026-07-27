@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+
+    <!-- Brand green -->
+    <color name="primary">#16A34A</color>
+    <color name="primary_light">#22C55E</color>
+    <color name="primary_dark">#15803D</color>
+    <color name="primary_950">#052E16</color>
+    <color name="primary_50">#F0FDF4</color>
+    <color name="primary_100">#DCFCE7</color>
+    <color name="primary_container">#DCFCE7</color>
+
+    <!-- Champagne gold accent -->
+    <color name="accent">#D59333</color>
+    <color name="accent_light">#E0AD57</color>
+    <color name="accent_50">#FAF1DD</color>
+
+    <!-- Neutrals -->
+    <color name="cream">#FDFDFB</color>
+    <color name="cream_100">#F9F8F3</color>
+    <color name="cream_200">#F2F0E7</color>
+    <color name="text">#1F2937</color>
+    <color name="text_muted">#6B7280</color>
+    <color name="text_light">#9CA3AF</color>
+    <color name="hairline">#E5E7EB</color>
+
+    <color name="star">#E0AD57</color>
+</resources>

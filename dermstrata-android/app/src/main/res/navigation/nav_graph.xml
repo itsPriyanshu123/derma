@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.dermstrata.clinic.ui.home.HomeFragment"
+        android:label="@string/app_name"
+        tools:layout="@layout/fragment_home"
+        xmlns:tools="http://schemas.android.com/tools" />
+
+    <fragment
+        android:id="@+id/servicesFragment"
+        android:name="com.dermstrata.clinic.ui.services.ServicesFragment"
+        android:label="@string/nav_services" />
+
+    <fragment
+        android:id="@+id/galleryFragment"
+        android:name="com.dermstrata.clinic.ui.gallery.GalleryFragment"
+        android:label="@string/nav_gallery" />
+
+    <fragment
+        android:id="@+id/blogFragment"
+        android:name="com.dermstrata.clinic.ui.blog.BlogFragment"
+        android:label="@string/nav_blog" />
+
+    <fragment
+        android:id="@+id/contactFragment"
+        android:name="com.dermstrata.clinic.ui.contact.ContactFragment"
+        android:label="@string/nav_contact" />
+
+    <fragment
+        android:id="@+id/aboutFragment"
+        android:name="com.dermstrata.clinic.ui.about.AboutFragment"
+        android:label="@string/menu_about" />
+
+    <fragment
+        android:id="@+id/locationsFragment"
+        android:name="com.dermstrata.clinic.ui.locations.LocationsFragment"
+        android:label="@string/menu_locations" />
+
+    <fragment
+        android:id="@+id/diagnosisFragment"
+        android:name="com.dermstrata.clinic.ui.diagnosis.DiagnosisFragment"
+        android:label="Skin Analysis" />
+
+    <fragment
+        android:id="@+id/offersFragment"
+        android:name="com.dermstrata.clinic.ui.offers.OffersFragment"
+        android:label="Offers" />
+</navigation>

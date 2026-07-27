@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/action_account"
+        android:icon="@drawable/ic_account"
+        android:iconTint="@color/white"
+        android:title="Account"
+        app:showAsAction="ifRoom" />
+    <item
+        android:id="@+id/action_share"
+        android:icon="@drawable/ic_share"
+        android:iconTint="@color/white"
+        android:title="Share App"
+        app:showAsAction="ifRoom" />
+    <item
+        android:id="@+id/offersFragment"
+        android:icon="@drawable/ic_offer"
+        android:title="Offers"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/aboutFragment"
+        android:icon="@drawable/ic_people"
+        android:title="@string/menu_about"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/locationsFragment"
+        android:icon="@drawable/ic_place"
+        android:title="@string/menu_locations"
+        app:showAsAction="never" />
+</menu>
